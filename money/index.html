@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Money — Vases Communicants</title>
+<style>
+  :root{
+    --bg:#f7f5f0; --card:#ffffff; --ink:#14161a; --muted:#6b7280;
+    --line:#e5e1d8; --blue:#2563eb; --emerald:#0e9f6e; --red:#d64545;
+    --amber:#e8a13a; --violet:#7c5cd6;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1060px;margin:0 auto;padding:28px 18px 60px}
+  h1{font-size:26px;margin:0 0 4px;letter-spacing:-.02em}
+  .sub{color:var(--muted);font-size:14px;margin-bottom:26px}
+  h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);
+    margin:34px 0 12px}
+  /* vessels */
+  .vessels{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .vessel{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:16px;position:relative;overflow:hidden}
+  .vessel .job{font-size:11px;font-weight:700;letter-spacing:.09em;color:var(--muted)}
+  .vessel .name{font-size:17px;font-weight:700;margin:2px 0 8px}
+  .tank{height:110px;border:1.5px solid var(--line);border-radius:10px;position:relative;
+    overflow:hidden;background:#fbfaf7}
+  .liquid{position:absolute;left:0;right:0;bottom:0;transition:height .6s ease}
+  .liquid::after{content:"";position:absolute;top:-6px;left:0;right:0;height:8px;
+    background:inherit;opacity:.45;border-radius:50%}
+  .bal{font-size:21px;font-weight:800;margin-top:10px}
+  .note{font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:4px}
+  /* bars */
+  .lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+  .line-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+  .line-item .row{display:flex;justify-content:space-between;align-items:baseline}
+  .line-item .lname{font-weight:650;font-size:14.5px}
+  .line-item .amt{font-size:13px;color:var(--muted);white-space:nowrap}
+  .bar{height:8px;background:#efede6;border-radius:99px;margin:9px 0 6px;overflow:hidden}
+  .bar>div{height:100%;border-radius:99px;background:var(--blue)}
+  .bar>div.warn{background:var(--amber)} .bar>div.over{background:var(--red)}
+  .left{font-size:12.5px;color:var(--muted)}
+  /* timeline */
+  .tl{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 0}
+  .tl .ev{display:flex;gap:14px;padding:11px 16px;border-bottom:1px solid #f0ede4;align-items:baseline}
+  .tl .ev:last-child{border-bottom:none}
+  .tl .d{font-weight:700;font-size:13px;min-width:64px;color:var(--muted)}
+  .tl .what{flex:1;font-size:14.5px}
+  .tl .how{font-size:13.5px;color:var(--muted);white-space:nowrap}
+  .paid{opacity:.55} .paid .what{text-decoration:line-through}
+  .flag{color:var(--red);font-weight:650}
+  /* goal */
+  .goal{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .goal .big{font-size:30px;font-weight:800}
+  .goalbar{height:14px;background:#efede6;border-radius:99px;overflow:hidden;margin:12px 0}
+  .goalbar>div{height:100%;background:var(--emerald);border-radius:99px}
+  .miles{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .mile{font-size:12.5px;border:1px solid var(--line);border-radius:99px;padding:5px 11px;color:var(--muted)}
+  .mile b{color:var(--ink)}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 17px}
+  .panel h3{margin:0 0 8px;font-size:14px}
+  .panel p{font-size:13.5px;color:var(--muted);line-height:1.55;margin:6px 0}
+  .panel p b{color:var(--ink)}
+  footer{margin-top:38px;font-size:12.5px;color:var(--muted);line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Money — vases communicants</h1>
+  <div class="sub">Snapshot: Nov 30, 2026 · December plan · Bookkeeping only — this page never moves money.</div>
+
+  <h2>The vessels</h2>
+  <div class="vessels">
+    <div class="vessel">
+      <div class="job">BILLS</div><div class="name">Wells Fargo</div>
+      <div class="tank"><div class="liquid" style="height:89%;background:var(--blue)"></div></div>
+      <div class="bal">$2,663</div>
+      <div class="note">Clear Access · …3875. Rent + utilities via Bilt, Quantum, Visible, sadaqa. Nothing else, ever. Covered the Chime overdraft today (−$92), so Dec 1 rent leaves only ~$42 — no new bills move here until the new deposit split is live.</div>
+    </div>
+    <div class="vessel">
+      <div class="job">SAVINGS — THE VAULT</div><div class="name">Chase</div>
+      <div class="tank"><div class="liquid" style="height:25%;background:var(--emerald)"></div></div>
+      <div class="bal">$2,525</div>
+      <div class="note">Total Checking. Do not touch — deliberately hard to reach. This balance is the April goal count. $2,100/mo guaranteed by the deposit split, hard push to $2,300, goal $2,500.</div>
+    </div>
+    <div class="vessel">
+      <div class="job">SPENDING</div><div class="name">Chime Checking</div>
+      <div class="tank"><div class="liquid" style="height:2%;background:var(--blue)"></div></div>
+      <div class="bal">$0</div>
+      <div class="note">Daily life, and the only card in Apple Pay. Overdraft fixed today — back to zero, never negative again.</div>
+    </div>
+    <div class="vessel">
+      <div class="job">THE POTS</div><div class="name">Bank of America</div>
+      <div class="tank"><div class="liquid" style="height:4%;background:var(--violet)"></div></div>
+      <div class="bal">$6</div>
+      <div class="note">SafeBalance. The Maty pot and the people pot live here. Not a tap — sending from here means opening the app and thinking. December's sends (Maty, friend) went out ahead of the pots' first refill.</div>
+    </div>
+    <div class="vessel">
+      <div class="job">CREDIT ONLY</div><div class="name">Chime Credit Builder</div>
+      <div class="tank"><div class="liquid" style="height:3%;background:#9aa3ad"></div></div>
+      <div class="bal">$0.26</div>
+      <div class="note">Credit history only. One anchor bill — Amazon Prime $8.26/mo — paid in full every month. Score 687, 100% on time.</div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:12px">Payday plumbing (base ~$6,200): <b>Wells Fargo $2,950 · Chase $2,100 · Chime $800 · BofA $350.</b> Sweep rule: extra income above those lines pushes Chase to $2,300, then $2,500. Savings moves first — a category that overspends is paid by cutting another category, never savings.</p>
+
+  <h2>What's left — December</h2>
+  <div class="lines">
+    <div class="line-item"><div class="row"><span class="lname">Food — one budget, two doors</span><span class="amt">$0 of $550</span></div>
+      <div class="bar"><div style="width:0%"></div></div>
+      <div class="left"><b>$550 left</b> · Groceries $350 (weekly Walmart backbone) + eating out $200. Overspend on one door eats the other.</div></div>
+    <div class="line-item"><div class="row"><span class="lname">Maty pot</span><span class="amt">$215 of $200/mo</span></div>
+      <div class="bar"><div class="over" style="width:100%"></div></div>
+      <div class="left"><b>December covered</b> · CAD 300 (~$215) sent Nov 30 — she's moving house Dec 1. Pot rolls over, cap $600; December ran ahead of the first refill on purpose.</div></div>
+    <div class="line-item"><div class="row"><span class="lname">People pot</span><span class="amt">$58 of $300</span></div>
+      <div class="bar"><div style="width:19%"></div></div>
+      <div class="left"><b>$242 left</b> · Hard cap, everyone else total — incl. TapTap family extras up to $200. The $58 to a friend is out.</div></div>
+    <div class="line-item"><div class="row"><span class="lname">Self pot</span><span class="amt">$0 of $150</span></div>
+      <div class="bar"><div style="width:0%"></div></div>
+      <div class="left"><b>$150 left</b> · One outfit a month, guilt-free. Rolls over, cap $300. Mirrors the Maty pot — underspend on one can top up the other.</div></div>
+    <div class="line-item"><div class="row"><span class="lname">Grooming</span><span class="amt">$0 of $100</span></div>
+      <div class="bar"><div style="width:0%"></div></div>
+      <div class="left"><b>$100 left</b> · Two haircuts × $50, every 10–14 days. A bill, not a splurge.</div></div>
+    <div class="line-item"><div class="row"><span class="lname">Soccer</span><span class="amt">$0 of $50</span></div>
+      <div class="bar"><div style="width:0%"></div></div>
+      <div class="left"><b>$50 left</b> · Venmo float, ~$10 a week. Nothing else lives in Venmo.</div></div>
+    <div class="line-item"><div class="row"><span class="lname">Subscriptions</span><span class="amt">cap $95</span></div>
+      <div class="bar"><div style="width:0%"></div></div>
+      <div class="left"><b>Cleanup in progress</b> · Spotify and both Netflix lines being cancelled; Audible dies before Dec 2, after the credits are spent. Stays: Prime $8.26, iCloud ~$7.69, Uber One $9.99 on a 30-day prove-it.</div></div>
+    <div class="line-item"><div class="row"><span class="lname">Cash withdrawals</span><span class="amt">$0 of $400</span></div>
+      <div class="bar"><div style="width:0%"></div></div>
+      <div class="left"><b>$400 left</b> · $100 a week max. Cash averaged ~$1,700/mo untracked last year — this is the dam.</div></div>
+    <div class="line-item"><div class="row"><span class="lname">TapTap — stepmother</span><span class="amt">$100 on the 1st</span></div>
+      <div class="bar"><div style="width:0%"></div></div>
+      <div class="left"><b>Due Dec 1</b> · The only pre-approved send. Everything else on TapTap needs a name and a number first.</div></div>
+  </div>
+
+  <h2>What's coming</h2>
+  <div class="tl">
+    <div class="ev"><span class="d">Dec 1</span><span class="what">Rent + utilities via Bilt — rent $2,365 + utilities $255.62 (autopay OFF, pay manually from Wells Fargo)</span><span class="how">−$2,620.62</span></div>
+    <div class="ev"><span class="d">Dec 1</span><span class="what">TapTap — stepmother, the monthly $100</span><span class="how">−$100</span></div>
+    <div class="ev paid"><span class="d">Dec 1</span><span class="what">Maty — CAD 300, moving help (sent Nov 30)</span><span class="how">−$215 ✓</span></div>
+    <div class="ev paid"><span class="d">Dec 1</span><span class="what">Friend payment (sent Nov 30)</span><span class="how">−$58 ✓</span></div>
+    <div class="ev"><span class="d">Dec 2</span><span class="what">Audible — spend the credits, then cancel BEFORE this lands</span><span class="how">−$16.49</span></div>
+    <div class="ev"><span class="d">Dec 2</span><span class="what">Sadaqa</span><span class="how">−$15</span></div>
+    <div class="ev"><span class="d">~Dec 9</span><span class="what">Visible (phone)</span><span class="how">−$25</span></div>
+    <div class="ev"><span class="d">~Dec 16</span><span class="what">Quantum Fiber — billing under audit for duplicate charges; one payment method survives</span><span class="how">−$50</span></div>
+    <div class="ev"><span class="d">Dec 29</span><span class="what">Flight to Bamako — already paid. In Mali ~Dec 31 → Jan 21.</span><span class="how">$0</span></div>
+    <div class="ev"><span class="d">Jan 1</span><span class="what"><span class="flag">Rent is due while you're in Bamako.</span> Pay it before you leave on Dec 29, or pay from Mali — autopay is OFF.</span><span class="how">−$2,620</span></div>
+  </div>
+
+  <h2>The April goal</h2>
+  <div class="goal">
+    <div class="big">$2,525 <span style="font-size:16px;color:var(--muted)">of $10,000 in Chase by April 1 — the nikah fund</span></div>
+    <div class="goalbar"><div style="width:25%"></div></div>
+    <div class="note">Pace: $2,100 guaranteed by plumbing · hard push $2,300 · goal $2,500/mo. March carries a ~$1,000 Canada / Eid trip earmark, so March peaks at $11,000 before the trip spends.</div>
+    <div class="miles">
+      <span class="mile">Dec 31 · <b>$3,500</b></span>
+      <span class="mile">Jan 31 · <b>$6,000</b></span>
+      <span class="mile">Feb 28 · <b>$8,500</b></span>
+      <span class="mile">Mar 31 · <b>$11,000</b> pre-trip</span>
+      <span class="mile">Apr 1 · <b>$10,000</b> standing</span>
+    </div>
+  </div>
+
+  <h2>Ledgers</h2>
+  <div class="cols">
+    <div class="panel"><h3>Naremba float: +$518 in your favor</h3>
+      <p>He sent <b>$3,488</b> this year; <b>$2,970</b> went out on his behalf — to him, to Ramata, and Neeraja's $150/mo tutoring for his daughter. The $518 float covers the next three months of tutoring. <b>Rule: Neeraja gets paid only from money Naremba has already sent. You're not his bank.</b></p></div>
+    <div class="panel"><h3>TapTap — the leak, measured</h3>
+      <p><b>$8,131 across 48 sends</b> in 12 months. March $2,238 and April $1,886 were blowouts. November was exactly $100, one send — proof the discipline exists. Only the stepmother's $100 on the 1st is pre-approved now.</p></div>
+    <div class="panel"><h3>Home stock — the empty-fridge fix</h3>
+      <p>Staples get par levels (bread, eggs, milk, rice, chicken, ground beef, pasta, frozen veg). Hitting par queues the item for the next Walmart order <b>before</b> it runs out — no more vending machine, office Safeway, or DoorDash because there's no meat at home. Stock list starts when the first fridge count lands.</p></div>
+  </div>
+
+  <footer>
+    Private page — unlisted, not in the site navigation, noindexed.<br>
+    Balances: Nov 30, 2026 audit (Plaid + Bilt), corrected same day for the sends and the Chime fix. Refreshed by the daily money watch.
+  </footer>
+</div>
+</body>
+</html>
